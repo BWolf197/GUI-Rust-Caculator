@@ -1,0 +1,8 @@
+[package]
+name = "rust_gui_calculator_fixed"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"
+meval = "0.2"

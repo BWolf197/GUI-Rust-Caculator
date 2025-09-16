@@ -1,0 +1,5 @@
+D:\self_learn\gui_calculator\target\debug\deps\web_time-66feaccbb4246e09.d: C:\Users\tho.dao\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web-time-0.2.4\src\lib.rs
+
+D:\self_learn\gui_calculator\target\debug\deps\libweb_time-66feaccbb4246e09.rmeta: C:\Users\tho.dao\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web-time-0.2.4\src\lib.rs
+
+C:\Users\tho.dao\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web-time-0.2.4\src\lib.rs:
